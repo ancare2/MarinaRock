@@ -32,7 +32,7 @@ Usuario: {user_message}
 Asistente:"""
 
     response = openai.ChatCompletion.create(
-        model="gpt-3.5-turbo",  # O "gpt-4" si tienes acceso
+        model="gpt-3.5-turbo",  
         messages=[
             {"role": "user", "content": prompt}
         ]
